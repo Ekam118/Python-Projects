@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="text-center mb-4">
+    Search Book
+</h2>
+<form method="GET" action="{{ url_for('search_book') }}">
+    <div class="input-group mb-4">
+        <input type="text" name="search" class="form-control" placeholder="Search by Title, Author, ISBN, Category or Status" value="{{ search }}">
+        <button type="submit" class="btn btn-primary">
+            Search
+        </button>
+    </div>
+</form>
+<table class="table table-bordered table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>Cover</th>
+            <th>Title</th>
+            <th>Author</th>
+            <th>ISBN</th>
+            <th>Category</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% if books.items %}
+            {% for book in books.items %}
+            <tr>
+                <td>
+                    {% if book.cover_image %}
+                        <img src="{{ url_for('static', filename='uploads/books/' + book.cover_image) }}"
+                            width="70"
+                            height="90">
+                    {% else %}
+                        No Image
+                    {% endif %}
+                </td>
+                <td>{{ book.title }}</td>
+                <td>{{ book.author }}</td>
+                <td>{{ book.isbn }}</td>
+                <td>{{ book.category }}</td>
+                <td>{{ book.status }}</td>
+            </tr>
+            {% endfor %}
+        {% else %}
+            <tr>
+                <td colspan="6" class="text-center">
+                    No Books Found
+                </td>
+            </tr>
+        {% endif %}
+    </tbody>
+</table>
+<nav>
+    <ul class="pagination justify-content-center">
+        {% if books.has_prev %}
+        <li class="page-item">
+            <a class="page-link" href="{{ url_for('search_book', page=books.prev_num, search=search) }}">
+                Previous
+            </a>
+        </li>
+        {% endif %}
+        <li class="page-item active">
+            <span class="page-link">{{ books.page }}</span>
+        </li>
+        {% if books.has_next %}
+        <li class="page-item">
+            <a class="page-link" href="{{ url_for('search_book', page=books.next_num, search=search) }}">
+                Next
+            </a>
+        </li>
+        {% endif %}
+    </ul>
+</nav>
+{% endblock %}

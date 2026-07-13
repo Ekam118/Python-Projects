@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="text-center mb-4">
+    Welcome, {{ session["user_name"] }}
+</h2>
+<div class="row">
+    <div class="col-md-4 mb-3">
+        <div class="card bg-primary text-white shadow">
+            <div class="card-body text-center">
+                <h2>{{ total_books }}</h2>
+                <h5>Total Books</h5>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card bg-success text-white shadow">
+            <div class="card-body text-center">
+                <h2>{{ available_books }}</h2>
+                <h5>Available Books</h5>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card bg-warning text-dark shadow">
+            <div class="card-body text-center">
+                <h2>{{ issued_books }}</h2>
+                <h5>Issued Books</h5>
+            </div>
+        </div>
+    </div>
+</div>
+<hr>
+<h3 class="mb-3">
+    Recently Added Books
+</h3>
+<table class="table table-bordered table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>Cover</th>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Category</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% if recent_books %}
+            {% for book in recent_books %}
+            <tr>
+                <td>
+                    {% if book.cover_image %}
+                    <img src="{{ url_for('static', filename='uploads/books/' + book.cover_image) }}"
+                        width="60"
+                        height="80">
+                    {% else %}
+                    No Image
+                    {% endif %}
+                </td>
+                <td>{{ book.title }}</td>
+                <td>{{ book.author }}</td>
+                <td>{{ book.category }}</td>
+                <td>{{ book.status }}</td>
+            </tr>
+            {% endfor %}
+        {% else %}
+            <tr>
+                <td colspan="5" class="text-center">
+                    No Books Added Yet
+                </td>
+            </tr>
+        {% endif %}
+    </tbody>
+</table>
+{% endblock %}
