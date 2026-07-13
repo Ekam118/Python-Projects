@@ -1,0 +1,77 @@
+body{
+    font-family:Arial;
+}
+
+.nav{
+    background-color:salmon;
+    height:50px;
+    line-height:50px;
+}
+
+.logo{
+    margin:70px;
+    font-size:25px;
+    font-weight:bold;
+}
+
+.nav a{
+    text-decoration:none;
+    color:black;
+    margin:50px;
+}
+.nav a:hover{
+    color:white;
+}
+
+.banner{
+    width:100%;
+    height:300px;
+    position:relative;
+}
+
+.banner img{
+    width:100%;
+    height:300px;
+}
+
+.bannertext{
+    position:absolute;
+    top:100px;
+    left:0;
+    width:100%;
+    text-align:center;
+    color:black;
+}
+
+.bannertext h1{
+    font-size:35px;
+}
+
+.section{
+    margin-top:40px;
+}
+
+.text{
+    width:45%;
+    float:left;
+    margin-left:20px;
+}
+
+.text h2{
+    margin-bottom:20px;
+}
+
+.text p{
+    line-height:25px;
+}
+
+.image{
+    width:45%;
+    float:right;
+    text-align:center;
+}
+
+.image img{
+    width:300px;
+    height:250px;
+}
