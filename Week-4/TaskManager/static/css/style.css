@@ -1,0 +1,176 @@
+body{
+    font-family: Arial;
+}
+
+/* Form Box */
+
+.box{
+    width:350px;
+    margin:30px auto;
+    padding:20px;
+    background-color:crimson;
+    border-radius:10px;
+    color:white;
+}
+
+/* Heading */
+
+h2{
+    text-align:center;
+}
+
+/* Input */
+
+input,
+textarea{
+    width:92%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:10px;
+    font-weight:bold;
+    border:none;
+    border-radius:5px;
+}
+
+/* Button */
+
+button{
+    width:100%;
+    padding:10px;
+    background-color:blueviolet;
+    color:white;
+    border:none;
+    border-radius:5px;
+}
+
+button:hover{
+    background-color:darkblue;
+}
+
+/* Navbar */
+
+.navbar-brand{
+    font-size:20px;
+    font-family:'Times New Roman', Times, serif;
+    color:white !important;
+}
+
+.nav-link{
+    color:gold !important;
+    font-size:20px;
+    font-style:italic;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.nav-link:hover{
+    color:darkblue !important;
+}
+
+/* Welcome Heading */
+
+.head{
+    text-align:center;
+    color:blueviolet;
+    margin-top:20px;
+}
+
+/* Login/Register */
+
+.p1{
+    text-align:center;
+    margin-top:15px;
+}
+
+.a1{
+    color:gold;
+    text-decoration:none;
+}
+
+.a1:hover{
+    color:white;
+}
+
+/* Task Display */
+
+.task-box{
+    width:350px;
+    margin:20px auto;
+    padding:15px;
+    background-color:crimson;
+    border-radius:10px;
+    color:white;
+}
+
+.task-box h3{
+    text-align:center;
+}
+
+.task-box p{
+    margin:0;
+}
+
+
+
+/* body{
+    font-family: Arial;
+}
+
+
+.box{
+    width:350px;
+    margin:50px auto;
+    padding:20px;
+    background-color:crimson;
+    border-radius:10px;
+    color:white;
+}
+
+h2{
+    text-align: center;
+}
+
+input,textarea{
+    width: 92%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    font-weight: bold;
+} 
+
+button{
+    width: 100%;
+    padding: 10px;
+    background-color:blueviolet;
+    color: white;
+    border: none;
+}
+
+button:hover{
+    background-color:darkblue;
+}
+.navbar-brand{
+     font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+.nav-link {
+    color:gold;
+    font-size: 20px;
+    font-style:italic ;
+    font-family: 'Times New Roman', Times, serif;
+}
+.nav-link:hover{
+    color:darkblue;
+}
+
+.head{
+    text-align:center;
+    color:blueviolet;
+}
+.p1{
+    text-align:center; 
+    margin-top:15px;
+}
+.a1{
+    color:gold
+} */

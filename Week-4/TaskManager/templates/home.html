@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}
+Home
+{% endblock %}
+{% block content %}
+<h1 class="head">Welcome, {{ name }}</h1>
+<div class="box">
+    <h2>Tasks</h2>
+    <form method="POST" action="{{ url_for('home') }}">
+        Task Title:
+        <input type="text" name="title" required>
+        Task Description:
+        <textarea name="description" rows="4" required></textarea>
+        <button type="submit">Add Task</button>
+    </form>
+</div>
+<h2 class="head">My Task List</h2>
+{% if tasklist %}
+    {% for task in tasklist %}
+        <div class="task-box">
+            <h3>{{ task.title }}</h3>
+            <hr>
+            <p>{{ task.description }}</p>
+        </div>
+    {% endfor %}
+{% else %}
+    <h3 style="text-align:center; color:blueviolet;">
+        No Tasks Added Yet
+    </h3>
+{% endif %}
+{% endblock %}

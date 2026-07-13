@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}
+Delete Account
+{% endblock %}
+
+{% block content %}
+
+<div class="box">
+
+    <h2>DELETE ACCOUNT</h2>
+
+    <form method="POST" action="{{ url_for('delete') }}">
+
+        <p style="text-align:center;">
+            Are you sure you want to delete your account?
+        </p>
+
+        <button type="submit">
+            DELETE ACCOUNT
+        </button>
+
+        <br><br>
+
+        <p style="text-align:center;">
+            <a class="a1" href="{{ url_for('home') }}">
+                Cancel
+            </a>
+        </p>
+
+    </form>
+
+</div>
+
+{% endblock %}
