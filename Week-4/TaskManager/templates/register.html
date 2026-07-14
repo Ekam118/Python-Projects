@@ -43,35 +43,3 @@
 </div>
 </body>
 </html>
-
-
-<!-- 
-{% extends "base.html" %}
-{% block content %}
-<div class="box">
-  <form action="{{ url_for('register') }}" method="POST">
-  <h2>Registration Form</h2>
-    Full Name:
-    <input type="text"  name="full_name" required /><br><br>
-
-    Email:
-    <input type="email"  name="email" required /><br><br>
-
-    User Name:
-    <input type="text"  name="user_name" required /><br><br>
-
-    Password:
-    <input type="password" name="password" required /><br><br>
-
-    Confirm Password:
-    <input type="password"  name="confirm_pswd" required /><br><br>
-    
-    <button type="submit">Register</button>
-    <p class="p1">
-    Already have an account?
-    <a class="a1" href="{{ url_for('login') }}">Login</a>
-    </p>
-  </form>
-
-</div>
-{% endblock %} -->
